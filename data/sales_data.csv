@@ -1,0 +1,61 @@
+Product,City,Salesperson,Quantity,UnitPrice
+Smartphone,Mumbai,Sneha,4,649.0
+Keyboard,Mumbai,Kabir,1,79.99
+Monitor,Kolkata,Priya,1,329.5
+Tablet,Mumbai,Aarav,2,449.5
+Laptop,Mumbai,Aarav,7,899.99
+Laptop,Delhi,Priya,7,899.99
+Laptop,Bengaluru,Sneha,6,899.99
+Headphones,Kolkata,Kabir,2,149.99
+Tablet,Bengaluru,Aarav,3,449.5
+Monitor,Hyderabad,Rohan,7,329.5
+Laptop,Kolkata,Priya,4,899.99
+Keyboard,Bengaluru,Aarav,8,79.99
+Headphones,Bengaluru,Aarav,2,149.99
+Gaming Laptop,Kolkata,Priya,8,1299.5
+Laptop,Kolkata,Kabir,1,899.99
+Laptop,Kolkata,Priya,4,899.99
+Gaming Laptop,Kolkata,Rohan,4,1299.5
+Tablet,Bengaluru,Sneha,1,449.5
+Smartphone,Mumbai,Priya,2,649.0
+Gaming Laptop,Bengaluru,Kabir,1,1299.5
+Tablet,Hyderabad,Kabir,8,449.5
+Laptop,Delhi,Priya,6,899.99
+Gaming Laptop,Mumbai,Rohan,4,1299.5
+Smartphone,Bengaluru,Priya,5,649.0
+Smartphone,Mumbai,Priya,5,649.0
+Headphones,Mumbai,Aarav,8,149.99
+Laptop,Kolkata,Rohan,3,899.99
+Smartphone,Delhi,Rohan,7,649.0
+Tablet,Hyderabad,Aarav,1,449.5
+Laptop,Mumbai,Priya,1,899.99
+Tablet,Bengaluru,Kabir,3,449.5
+Laptop,Kolkata,Aarav,3,899.99
+Laptop,Kolkata,Aarav,8,899.99
+Keyboard,Delhi,Rohan,8,79.99
+Keyboard,Kolkata,Kabir,3,79.99
+Headphones,Delhi,Aarav,4,149.99
+Gaming Laptop,Delhi,Sneha,8,1299.5
+Laptop,Mumbai,Sneha,6,899.99
+Monitor,Bengaluru,Aarav,8,329.5
+Smartphone,Bengaluru,Sneha,1,649.0
+Laptop,Bengaluru,Priya,8,899.99
+Smartphone,Delhi,Rohan,4,649.0
+Laptop,Mumbai,Rohan,3,899.99
+Keyboard,Delhi,Rohan,1,79.99
+Gaming Laptop,Hyderabad,Aarav,8,1299.5
+Monitor,Bengaluru,Sneha,4,329.5
+Gaming Laptop,Mumbai,Priya,6,1299.5
+Tablet,Kolkata,Aarav,8,449.5
+Tablet,Bengaluru,Aarav,4,449.5
+Laptop,Bengaluru,Rohan,6,899.99
+Keyboard,Mumbai,Sneha,3,79.99
+Monitor,Bengaluru,Aarav,8,329.5
+Keyboard,Hyderabad,Rohan,6,79.99
+Headphones,Kolkata,Aarav,1,149.99
+Tablet,Delhi,Rohan,3,449.5
+Keyboard,Hyderabad,Aarav,1,79.99
+Laptop,Kolkata,Sneha,5,899.99
+Laptop,Bengaluru,Priya,2,899.99
+Laptop,Hyderabad,Kabir,8,899.99
+Smartphone,Delhi,Aarav,6,649.0

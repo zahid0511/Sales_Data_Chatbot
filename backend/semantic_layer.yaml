@@ -1,0 +1,34 @@
+table_name: sales_data
+description: "Transactional sales records across cities, products, and salespersons."
+
+columns:
+  - name: Product
+    type: VARCHAR
+    description: "Name of the product sold (e.g., Laptop, Phone)."
+  - name: City
+    type: VARCHAR
+    description: "City where the sale occurred."
+  - name: Salesperson
+    type: VARCHAR
+    description: "Name of the representative who closed the sale."
+  - name: Quantity
+    type: INTEGER
+    description: "Number of units sold in the transaction."
+  - name: UnitPrice
+    type: DOUBLE
+    description: "Price per single unit."
+
+metrics:
+  Revenue:
+    formula: "SUM(Quantity * UnitPrice)"
+    description: "Total sales revenue."
+  Average_Order_Value:
+    formula: "AVG(Quantity * UnitPrice)"
+    description: "Average revenue per order row."
+
+rules:
+  - "Always query the table named 'sales_data'."
+  - "Use standard DuckDB SQL syntax only."
+  - "Use ILIKE for case-insensitive text filtering (e.g., Product ILIKE '%laptop%')."
+  - "Round monetary outputs to 2 decimal places using ROUND(..., 2)."
+  - "Always limit raw row outputs to 50 rows unless performing an aggregation."
